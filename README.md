@@ -2,8 +2,6 @@
 
 A modern, responsive React.js application for discovering and managing recipes from around the world. Built with React, this project demonstrates proficiency in frontend development, API integration, state management, and modern UI/UX design.
 
-> 📖 **For detailed technical documentation, see [DOCUMENTATION.md](./DOCUMENTATION.md)**
-
 ## ✨ Features
 
 - **Recipe Search**: Search recipes by name or ingredient
